@@ -1,0 +1,595 @@
+{
+ "phone": "",
+ "notice": "Deri të hënën, 28 dhjetor, pranojmë porositë e fundit për vitin 2026.",
+ "noticeUntil": "2026-12-28",
+ "products": [
+  {
+   "id": 1,
+   "cat": "arom",
+   "sq": "Qiri aromatik me pjatë dekorative",
+   "en": "Scented candle with decorative plate",
+   "price": 1600,
+   "images": [
+    "img/p124.webp"
+   ]
+  },
+  {
+   "id": 2,
+   "cat": "arom",
+   "sq": "Set qirinj aromatikë (i madh + i vogël)",
+   "en": "Scented candle set, large and small",
+   "price": 2500,
+   "images": [
+    "img/p125.webp"
+   ]
+  },
+  {
+   "id": 3,
+   "cat": "arom",
+   "sq": "Set qirinj aromatikë festiv",
+   "en": "Festive scented candle set",
+   "price": 2000,
+   "images": [
+    "img/p126.webp"
+   ]
+  },
+  {
+   "id": 4,
+   "cat": "arom",
+   "sq": "Qiri aromatik oval",
+   "en": "Oval scented candle",
+   "price": 3500,
+   "images": [
+    "img/p127.webp",
+    "img/p134.webp",
+    "img/p135.webp"
+   ]
+  },
+  {
+   "id": 5,
+   "cat": "arom",
+   "sq": "Qiri aromatik Narcis në gotë",
+   "en": "Narcis glass candle",
+   "price": 0,
+   "images": [
+    "img/p88.webp",
+    "img/p95.webp",
+    "img/p123.webp"
+   ]
+  },
+  {
+   "id": 6,
+   "cat": "arom",
+   "sq": "Tas me shumë fitila, formë valë",
+   "en": "Wave multi-wick bowl",
+   "price": 0,
+   "images": [
+    "img/p59.webp",
+    "img/p60.webp",
+    "img/p21.webp",
+    "img/p25.webp",
+    "img/p121.webp"
+   ]
+  },
+  {
+   "id": 7,
+   "cat": "arom",
+   "sq": "Tas me 5 fitila",
+   "en": "Ribbed five-wick bowl",
+   "price": 0,
+   "images": [
+    "img/p33.webp",
+    "img/p67.webp"
+   ]
+  },
+  {
+   "id": 8,
+   "cat": "arom",
+   "sq": "Qirinj në enë të zezë",
+   "en": "Black vessel candles",
+   "price": 0,
+   "images": [
+    "img/p23.webp",
+    "img/p61.webp",
+    "img/p122.webp",
+    "img/p63.webp",
+    "img/p24.webp",
+    "img/p26.webp"
+   ]
+  },
+  {
+   "id": 9,
+   "cat": "arom",
+   "sq": "Set neutral me difuzor",
+   "en": "Neutral set with diffuser",
+   "price": 0,
+   "images": [
+    "img/p4.webp",
+    "img/p29.webp",
+    "img/p64.webp"
+   ]
+  },
+  {
+   "id": 10,
+   "cat": "arom",
+   "sq": "Qiri në enë rrumbullake",
+   "en": "Round vessel candle",
+   "price": 0,
+   "images": [
+    "img/p9.webp",
+    "img/p31.webp",
+    "img/p32.webp",
+    "img/p28.webp",
+    "img/p6.webp"
+   ]
+  },
+  {
+   "id": 11,
+   "cat": "xmas",
+   "sq": "Set topa Krishtlindje",
+   "en": "Christmas bauble set",
+   "price": 2500,
+   "images": [
+    "img/p131.webp",
+    "img/p140.webp",
+    "img/p54.webp",
+    "img/p74.webp",
+    "img/p78.webp",
+    "img/p76.webp",
+    "img/p102.webp",
+    "img/p83.webp"
+   ]
+  },
+  {
+   "id": 12,
+   "cat": "xmas",
+   "sq": "Set pema festive",
+   "en": "Festive tree set",
+   "price": 2500,
+   "images": [
+    "img/p129.webp",
+    "img/p53.webp",
+    "img/p75.webp",
+    "img/p100.webp",
+    "img/p108.webp"
+   ]
+  },
+  {
+   "id": 13,
+   "cat": "xmas",
+   "sq": "Set dekorativ Krishtlindje",
+   "en": "Christmas decor set",
+   "price": 2500,
+   "images": [
+    "img/p128.webp",
+    "img/p55.webp",
+    "img/p86.webp"
+   ]
+  },
+  {
+   "id": 14,
+   "cat": "xmas",
+   "sq": "Set dekorativ festiv",
+   "en": "Festive figurine set",
+   "price": 2500,
+   "images": [
+    "img/p130.webp",
+    "img/p85.webp"
+   ]
+  },
+  {
+   "id": 15,
+   "cat": "xmas",
+   "sq": "Set Ylli & Home",
+   "en": "Star and Home set",
+   "price": 2500,
+   "images": [
+    "img/p132.webp"
+   ]
+  },
+  {
+   "id": 16,
+   "cat": "xmas",
+   "sq": "Topa të kuq spiralë",
+   "en": "Red swirl baubles",
+   "price": 0,
+   "images": [
+    "img/p110.webp",
+    "img/p77.webp",
+    "img/p39.webp"
+   ]
+  },
+  {
+   "id": 17,
+   "cat": "xmas",
+   "sq": "Topa aromatikë me kapak",
+   "en": "Bauble candle jars",
+   "price": 0,
+   "images": [
+    "img/p148.webp",
+    "img/p149.webp",
+    "img/p147.webp",
+    "img/p56.webp",
+    "img/p82.webp",
+    "img/p117.webp",
+    "img/p99.webp"
+   ]
+  },
+  {
+   "id": 18,
+   "cat": "xmas",
+   "sq": "Karuseli dhe këmbana",
+   "en": "Carousel and bell candles",
+   "price": 0,
+   "images": [
+    "img/p144.webp",
+    "img/p145.webp",
+    "img/p146.webp",
+    "img/p142.webp",
+    "img/p143.webp",
+    "img/p51.webp",
+    "img/p92.webp",
+    "img/p79.webp",
+    "img/p112.webp",
+    "img/p38.webp"
+   ]
+  },
+  {
+   "id": 19,
+   "cat": "xmas",
+   "sq": "Kali lëkundës",
+   "en": "Rocking horse",
+   "price": 0,
+   "images": [
+    "img/p52.webp",
+    "img/p97.webp"
+   ]
+  },
+  {
+   "id": 20,
+   "cat": "xmas",
+   "sq": "Slita e Krishtlindjes",
+   "en": "Christmas sleigh",
+   "price": 0,
+   "images": [
+    "img/p36.webp",
+    "img/p80.webp",
+    "img/p114.webp"
+   ]
+  },
+  {
+   "id": 21,
+   "cat": "xmas",
+   "sq": "Set çokollatë",
+   "en": "Chocolate brown set",
+   "price": 0,
+   "images": [
+    "img/p41.webp",
+    "img/p81.webp",
+    "img/p116.webp"
+   ]
+  },
+  {
+   "id": 22,
+   "cat": "xmas",
+   "sq": "Kompozim festiv i kuq",
+   "en": "Red festive arrangement",
+   "price": 0,
+   "images": [
+    "img/p68.webp",
+    "img/p87.webp",
+    "img/p106.webp",
+    "img/p136.webp",
+    "img/p137.webp",
+    "img/p138.webp",
+    "img/p139.webp"
+   ]
+  },
+  {
+   "id": 23,
+   "cat": "xmas",
+   "sq": "Zbukurime me mbajtëse",
+   "en": "Ornament candles on stands",
+   "price": 0,
+   "images": [
+    "img/p12.webp",
+    "img/p13.webp",
+    "img/p14.webp",
+    "img/p15.webp"
+   ]
+  },
+  {
+   "id": 24,
+   "cat": "xmas",
+   "sq": "4 qirinjtë e Adventit",
+   "en": "Advent candles",
+   "price": 0,
+   "images": [
+    "img/p104.webp"
+   ]
+  },
+  {
+   "id": 25,
+   "cat": "taper",
+   "sq": "Qirinj bordo me bazë",
+   "en": "Burgundy tapers with base",
+   "price": 0,
+   "images": [
+    "img/p84.webp",
+    "img/p133.webp",
+    "img/p141.webp",
+    "img/p57.webp",
+    "img/p113.webp"
+   ]
+  },
+  {
+   "id": 26,
+   "cat": "taper",
+   "sq": "Qirinj bordo në shandan ari",
+   "en": "Burgundy tapers, gold holders",
+   "price": 0,
+   "images": [
+    "img/p109.webp",
+    "img/p44.webp"
+   ]
+  },
+  {
+   "id": 27,
+   "cat": "taper",
+   "sq": "Qirinj krem në shandan ari",
+   "en": "Cream tapers, gold holders",
+   "price": 0,
+   "images": [
+    "img/p43.webp",
+    "img/p119.webp",
+    "img/p34.webp"
+   ]
+  },
+  {
+   "id": 28,
+   "cat": "taper",
+   "sq": "Qirinj spiralë me mbajtëse valë",
+   "en": "Spiral tapers, wave holder",
+   "price": 0,
+   "images": [
+    "img/p70.webp",
+    "img/p120.webp"
+   ]
+  },
+  {
+   "id": 29,
+   "cat": "taper",
+   "sq": "Qirinj spiralë të zinj",
+   "en": "Black spiral tapers",
+   "price": 0,
+   "images": [
+    "img/p8.webp",
+    "img/p10.webp"
+   ]
+  },
+  {
+   "id": 30,
+   "cat": "taper",
+   "sq": "Qiri me fjongo",
+   "en": "Ribbon taper set",
+   "price": 0,
+   "images": [
+    "img/p72.webp",
+    "img/p91.webp",
+    "img/p111.webp"
+   ]
+  },
+  {
+   "id": 31,
+   "cat": "taper",
+   "sq": "Shandan ari me gotë qelibar",
+   "en": "Gold holder and amber glass",
+   "price": 0,
+   "images": [
+    "img/p71.webp",
+    "img/p90.webp",
+    "img/p118.webp"
+   ]
+  },
+  {
+   "id": 32,
+   "cat": "taper",
+   "sq": "Set tavoline",
+   "en": "Table centrepiece",
+   "price": 0,
+   "images": [
+    "img/p69.webp",
+    "img/p89.webp",
+    "img/p107.webp"
+   ]
+  },
+  {
+   "id": 33,
+   "cat": "taper",
+   "sq": "Qirinj jeshil ulliri",
+   "en": "Olive green tapers",
+   "price": 0,
+   "images": [
+    "img/p66.webp"
+   ]
+  },
+  {
+   "id": 34,
+   "cat": "bee",
+   "sq": "Qirinj blete cilindrikë",
+   "en": "Beeswax pillars",
+   "price": 0,
+   "images": [
+    "img/p30.webp",
+    "img/p50.webp",
+    "img/p65.webp"
+   ]
+  },
+  {
+   "id": 35,
+   "cat": "bee",
+   "sq": "Qirinj blete gjeometrikë",
+   "en": "Geometric beeswax candles",
+   "price": 0,
+   "images": [
+    "img/p93.webp",
+    "img/p96.webp"
+   ]
+  },
+  {
+   "id": 36,
+   "cat": "decor",
+   "sq": "Qirinj me shtresë kafe",
+   "en": "Coffee-layer pillars",
+   "price": 0,
+   "images": [
+    "img/p20.webp",
+    "img/p22.webp",
+    "img/p62.webp"
+   ]
+  },
+  {
+   "id": 37,
+   "cat": "decor",
+   "sq": "Boçe pishe",
+   "en": "Pinecone candles",
+   "price": 0,
+   "images": [
+    "img/p27.webp",
+    "img/p45.webp"
+   ]
+  },
+  {
+   "id": 38,
+   "cat": "decor",
+   "sq": "Zemra dhe trëndafila",
+   "en": "Hearts and roses",
+   "price": 0,
+   "images": [
+    "img/p49.webp",
+    "img/p0.webp",
+    "img/p11.webp",
+    "img/p58.webp",
+    "img/p46.webp"
+   ]
+  },
+  {
+   "id": 39,
+   "cat": "decor",
+   "sq": "Set lule dhe shtyllë",
+   "en": "Flower and pillar set",
+   "price": 0,
+   "images": [
+    "img/p1.webp"
+   ]
+  },
+  {
+   "id": 40,
+   "cat": "decor",
+   "sq": "Set dardha dhe flluska",
+   "en": "Pear and bubble set",
+   "price": 0,
+   "images": [
+    "img/p2.webp"
+   ]
+  },
+  {
+   "id": 41,
+   "cat": "decor",
+   "sq": "Qiri oqean",
+   "en": "Ocean candle",
+   "price": 0,
+   "images": [
+    "img/p3.webp"
+   ]
+  },
+  {
+   "id": 42,
+   "cat": "decor",
+   "sq": "Yll deti dhe guaskë",
+   "en": "Sea star and shell",
+   "price": 0,
+   "images": [
+    "img/p5.webp"
+   ]
+  },
+  {
+   "id": 43,
+   "cat": "decor",
+   "sq": "Qiri limon",
+   "en": "Lemon candle",
+   "price": 0,
+   "images": [
+    "img/p47.webp"
+   ]
+  },
+  {
+   "id": 44,
+   "cat": "decor",
+   "sq": "Figura dashurie",
+   "en": "Love figurines",
+   "price": 0,
+   "images": [
+    "img/p7.webp",
+    "img/p48.webp"
+   ]
+  },
+  {
+   "id": 45,
+   "cat": "decor",
+   "sq": "Vazo bordo",
+   "en": "Burgundy accents",
+   "price": 0,
+   "images": [
+    "img/p101.webp",
+    "img/p98.webp"
+   ]
+  },
+  {
+   "id": 46,
+   "cat": "decor",
+   "sq": "Dekor jesmonite",
+   "en": "Jesmonite decor",
+   "price": 0,
+   "images": [
+    "img/p42.webp",
+    "img/p103.webp",
+    "img/p37.webp"
+   ]
+  },
+  {
+   "id": 47,
+   "cat": "autumn",
+   "sq": "Koleksioni Halloween",
+   "en": "Halloween collection",
+   "price": 0,
+   "images": [
+    "img/p19.webp",
+    "img/p18.webp",
+    "img/p16.webp",
+    "img/p17.webp"
+   ]
+  },
+  {
+   "id": 48,
+   "cat": "autumn",
+   "sq": "Kunguj vjeshte",
+   "en": "Autumn pumpkins",
+   "price": 0,
+   "images": [
+    "img/p35.webp",
+    "img/p40.webp"
+   ]
+  },
+  {
+   "id": 49,
+   "cat": "autumn",
+   "sq": "Kërpudha pylli",
+   "en": "Forest mushrooms",
+   "price": 0,
+   "images": [
+    "img/p94.webp"
+   ]
+  }
+ ]
+}
